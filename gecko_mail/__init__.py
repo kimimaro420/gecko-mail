@@ -1,6 +1,6 @@
 """gecko-mail: a trimmed, dependency-free Apple Mail MCP server (based on patrickfreyer/apple-mail-mcp 3.4.0, MIT)."""
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 UI_AVAILABLE = False
 
 from gecko_mail.server import mcp

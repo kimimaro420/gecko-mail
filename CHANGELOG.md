@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-17
+
+- Added the icon.
+
 ## 0.1.1 — 2026-12-17
 
 - Fixed `create_draft` on a real Mac: Mail can't resolve `item 1 of email addresses of account`; the list is copied first.

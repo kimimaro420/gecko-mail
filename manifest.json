@@ -2,7 +2,7 @@
   "manifest_version": "0.4",
   "name": "gecko-mail",
   "display_name": "Gecko Mail",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Apple Mail for Claude: read, draft, tidy. No sending, no permanent deletion, no third-party dependencies.",
   "author": {
     "name": "gecko-mail contributors"

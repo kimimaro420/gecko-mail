@@ -82,7 +82,7 @@ class Server:
         if method == "initialize":
             return {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
                     "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "gecko-mail", "version": "0.1.1"},
+                    "serverInfo": {"name": "gecko-mail", "version": "0.1.2"},
                     "instructions": INSTRUCTIONS}
         if method == "ping":
             return {}
