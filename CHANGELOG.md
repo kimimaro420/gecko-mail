@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-17
+
+- Fixed `create_draft` on a real Mac: Mail can't resolve `item 1 of email addresses of account`; the list is copied first.
+- Verified on macOS with Mail: accounts, inbox listing, unread counts, Cyrillic subject and body search in any letter case.
+
 ## 0.1.0 — 2026-12-17
 
 First release, forked in spirit from patrickfreyer/apple-mail-mcp 3.4.0.

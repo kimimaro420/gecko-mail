@@ -31,7 +31,9 @@ def create_draft(account: str, to: str, subject: str, body: str, cc: Optional[st
     script = f'''
 tell application "Mail"
     set targetAccount to account "{escape_applescript(account)}"
-    set senderAddress to item 1 of (email addresses of targetAccount)
+    -- copy the list first: Mail refuses "item 1 of email addresses of account"
+    set addressList to email addresses of targetAccount
+    set senderAddress to item 1 of addressList
     set newMessage to make new outgoing message with properties {{subject:"{escape_applescript(subject)}", content:"{escape_applescript(body)}", visible:false, sender:senderAddress}}
     tell newMessage
         {recipients}

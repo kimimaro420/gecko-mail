@@ -1,6 +1,6 @@
 [project]
 name = "gecko-mail"
-version = "0.1.0"
+version = "0.1.1"
 description = "Apple Mail for Claude Desktop: read, draft, tidy. No sending, no permanent deletion, no third-party dependencies."
 readme = "README.md"
 license = "MIT"
