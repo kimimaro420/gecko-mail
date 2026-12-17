@@ -1,0 +1,37 @@
+{
+  "manifest_version": "0.4",
+  "name": "gecko-mail",
+  "display_name": "Gecko Mail",
+  "version": "0.1.0",
+  "description": "Apple Mail for Claude: read, draft, tidy. No sending, no permanent deletion, no third-party dependencies.",
+  "author": {
+    "name": "gecko-mail contributors"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "uv",
+    "entry_point": "run.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--frozen",
+        "--directory",
+        "${__dirname}",
+        "run.py"
+      ]
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ],
+    "runtimes": {
+      "python": ">=3.10"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/gecko-mail"
+  }
+}
