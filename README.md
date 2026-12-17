@@ -2,7 +2,7 @@
 
 # gecko-mail
 
-[![tests](https://github.com/OWNER/gecko-mail/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/gecko-mail/actions/workflows/test.yml)
+[![tests](https://github.com/kimimaro420/gecko-mail/actions/workflows/test.yml/badge.svg)](https://github.com/kimimaro420/gecko-mail/actions/workflows/test.yml)
 
 Lets Claude Desktop read and tidy **Apple Mail on your Mac** — and nothing more.
 No sending, no permanent deletion, no third-party dependencies.
@@ -37,7 +37,7 @@ Honest limits: the guard is a blocklist, not a proof. About 5,000 lines come fro
 
 ## Install
 
-1. Download `gecko-mail.mcpb` from [Releases](https://github.com/OWNER/gecko-mail/releases) (or run `./build.sh`).
+1. Download `gecko-mail.mcpb` from [Releases](https://github.com/kimimaro420/gecko-mail/releases) (or run `./build.sh`).
 2. Open it; Claude Desktop offers to install it.
 3. Allow Claude to control Mail when macOS asks.
 4. In the extension's settings keep the tidy tools on **ask every time**.
