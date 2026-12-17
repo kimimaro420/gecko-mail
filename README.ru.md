@@ -1,4 +1,6 @@
-# gecko-mail 🦎
+<img src="icon.png" width="96" alt="">
+
+# gecko-mail
 
 Даёт Claude Desktop читать и разбирать **Apple Mail на твоём Mac** — и больше ничего.
 Без отправки, без окончательного удаления, без сторонних библиотек.

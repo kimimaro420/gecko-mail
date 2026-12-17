@@ -1,4 +1,6 @@
-# gecko-mail 🦎
+<img src="icon.png" width="96" alt="">
+
+# gecko-mail
 
 [![tests](https://github.com/OWNER/gecko-mail/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/gecko-mail/actions/workflows/test.yml)
 

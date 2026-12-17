@@ -3,5 +3,5 @@
 set -e
 cd "$(dirname "$0")"
 rm -f gecko-mail.mcpb
-zip -qr gecko-mail.mcpb manifest.json run.py pyproject.toml uv.lock LICENSE gecko_mail -x '*__pycache__*'
+zip -qr gecko-mail.mcpb manifest.json run.py pyproject.toml uv.lock LICENSE icon.png gecko_mail -x '*__pycache__*'
 echo gecko-mail.mcpb

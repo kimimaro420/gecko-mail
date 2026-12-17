@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- rounded wedge head, a bit uneven -->
+  <path fill="#8DBF5A" d="M256 72c96 0 190 46 210 138 14 66-12 130-70 170-40 28-88 50-140 50s-102-20-142-50C56 340 30 278 46 212 66 120 158 72 256 72z"/>
+  <!-- big eyes at the sides with vertical slit pupils -->
+  <g fill="#1B1B1B">
+    <ellipse cx="132" cy="214" rx="70" ry="74"/>
+    <ellipse cx="380" cy="214" rx="70" ry="74"/>
+    <circle cx="236" cy="300" r="8"/>
+    <circle cx="276" cy="300" r="8"/>
+  </g>
+  <g fill="#8DBF5A">
+    <path d="M132 156c10 24 10 92 0 116-10-24-10-92 0-116z"/>
+    <path d="M380 156c10 24 10 92 0 116-10-24-10-92 0-116z"/>
+  </g>
+  <path d="M96 318c30 52 92 72 160 72s130-20 160-72" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="round"/>
+</svg>
